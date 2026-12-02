@@ -1,11 +1,11 @@
 import { useRef, useState, type CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, RefreshCw, ShieldCheck, Star, Truck, Sparkles } from 'lucide-react';
-import { motion } from 'motion/react';
 import { useStore } from '../context/StoreContext';
 import { ProductCard } from '../components/ProductCard';
 import { SafeImage } from '../components/SafeImage';
 import { SeoHead } from '../components/SeoHead';
+import { HeroVideoSection } from '../components/HeroVideoSection';
 import { useProximityHover } from '../hooks/useProximityHover';
 
 interface ProximityMedallion {
@@ -235,57 +235,8 @@ export function HomePage() {
         description="Discover authentic natural gemstone jewellery, handcrafted bracelets, pendants, rings, Gua Sha stones, and sculpted stone art at Ash & Treasures."
       />
 
-      {/* C. Hero Section */}
-      <section className="border-b border-[#E8DDCC] bg-[#FCF9F3]">
-        <div className="container-atelier section-py-compact lg:py-14 xl:py-16">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10 xl:gap-12 items-center">
-            <div className="lg:col-span-5 flex flex-col justify-center min-w-0">
-              <p className="text-[11px] sm:text-xs font-semibold tracking-[0.12em] uppercase text-[#725B2C] mb-2 sm:mb-3">
-                Natural Gemstones · Handcrafted Atelier
-              </p>
-              <h1 className="fluid-hero-title font-semibold text-[#263B32] text-balance mb-3.5 sm:mb-5">
-                Nature&apos;s Beauty. Timeless Treasures.
-              </h1>
-              <p className="text-sm sm:text-base lg:text-lg text-[#57534E] leading-relaxed max-w-xl mb-5 sm:mb-8">
-                Discover the elegance of natural gemstones, thoughtfully crafted into timeless
-                jewellery and unique stone art.
-              </p>
-              <div className="flex flex-col min-[380px]:flex-row flex-wrap items-stretch min-[380px]:items-center gap-3">
-                <Link
-                  to="/shop"
-                  className="min-h-[46px] px-6 py-3 rounded-xl sm:rounded-lg bg-[#263B32] text-white text-sm font-semibold hover:bg-[#10251D] transition-colors inline-flex items-center justify-center gap-2 whitespace-nowrap"
-                >
-                  Explore Collection
-                  <ArrowRight className="w-4 h-4 text-[#B69A65]" />
-                </Link>
-                <a
-                  href="#bestsellers"
-                  className="min-h-[46px] px-6 py-3 rounded-xl sm:rounded-lg border-[1.5px] border-[#B69A65] text-[#263B32] text-sm font-semibold hover:bg-[#E8DDCC]/40 transition-colors inline-flex items-center justify-center whitespace-nowrap"
-                >
-                  Shop Bestsellers
-                </a>
-              </div>
-            </div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.45 }}
-              className="lg:col-span-7 min-w-0"
-            >
-              <div className="aspect-[4/3] sm:aspect-[16/10] lg:aspect-[16/10] max-h-[540px] w-full rounded-2xl overflow-hidden border border-[#E8DDCC] boutique-shadow">
-                <SafeImage
-                  src="/src/assets/images/hero_gemstone_atelier_1794915707350.jpg"
-                  alt="Ash & Treasures natural gemstone bracelets, pendants, and sculpted green jade Gua Sha stone"
-                  priority
-                  sizes="(max-width: 1023px) 100vw, 58vw"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-            </motion.div>
-          </div>
-        </div>
-      </section>
+      {/* C. Full-Viewport Luxury Campaign Video Hero */}
+      <HeroVideoSection />
 
       {/* C2. Compact Signature Stone Index */}
       <section className="section-py-compact bg-[#F8F5EF] border-b border-[#E8DDCC]">

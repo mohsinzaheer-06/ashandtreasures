@@ -73,7 +73,7 @@ export function Header() {
             </button>
             <Link
               to="/"
-              className="hidden lg:inline-block font-serif text-xl xl:text-2xl font-semibold tracking-tight text-[#263B32] whitespace-nowrap shrink-0"
+              className="hidden lg:inline-block font-brand text-lg xl:text-[1.35rem] font-bold tracking-[0.02em] text-[#263B32] whitespace-nowrap shrink-0"
             >
               Ash &amp; Treasures
             </Link>
@@ -82,7 +82,7 @@ export function Header() {
           {/* Center: Mobile & Tablet Brand Wordmark (symmetric 3-col grid guarantees zero overlap) */}
           <Link
             to="/"
-            className="lg:hidden justify-self-center font-serif text-[clamp(1.05rem,0.85rem+1.1vw,1.45rem)] font-semibold tracking-tight text-[#263B32] whitespace-nowrap text-center px-1"
+            className="lg:hidden justify-self-center font-brand text-[clamp(0.95rem,0.78rem+0.85vw,1.3rem)] font-bold tracking-[0.02em] text-[#263B32] whitespace-nowrap text-center px-1"
           >
             Ash &amp; Treasures
           </Link>
@@ -192,7 +192,7 @@ export function Header() {
                   className="relative z-10 w-[min(88vw,20rem)] bg-[#F8F5EF] h-[100dvh] flex flex-col border-r border-[#E8DDCC]"
                 >
                   <div className="px-4 h-14 sm:h-16 border-b border-[#E8DDCC] flex items-center justify-between shrink-0">
-                    <span className="font-serif text-xl font-semibold text-[#263B32]">
+                    <span className="font-brand text-lg font-bold tracking-[0.02em] text-[#263B32]">
                       Ash &amp; Treasures
                     </span>
                     <button

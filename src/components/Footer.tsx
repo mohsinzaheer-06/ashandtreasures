@@ -54,7 +54,7 @@ export function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-8">
           {/* Brand & Newsletter */}
           <div className="sm:col-span-2 lg:col-span-4 space-y-4 min-w-0">
-            <Link to="/" className="font-serif text-2xl font-semibold text-white inline-block">
+            <Link to="/" className="font-brand text-xl sm:text-2xl font-bold tracking-[0.02em] text-white inline-block">
               Ash &amp; Treasures
             </Link>
             <p className="text-sm text-[#E8DDCC]/90 leading-relaxed max-w-sm">
