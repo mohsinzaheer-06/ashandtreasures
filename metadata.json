@@ -1,0 +1,6 @@
+{
+  "name": "Ash & Treasures",
+  "description": "Authentic natural gemstone jewellery, handcrafted bracelets, pendants, rings, and carved stone art — affordable luxury crafted for timeless elegance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
